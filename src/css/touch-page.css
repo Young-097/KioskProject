@@ -1,0 +1,47 @@
+.tochscreen-ment-container{
+    height: calc(100% - 50%);
+    border-bottom : 4px solid black;
+}
+.tochscreen-picture{
+    height: 956px;
+}
+
+
+.tochscreen-ment1{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    height: calc(100% - 30%);
+    font-size: 160px;
+    font-weight: 700;
+    color: red;
+    
+}
+
+.tochscreen-ment2{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.tochscreen-ment2-icon{
+    display: flex;
+    justify-content: center;
+    width: 200px;
+    height: 200px;
+    font-size: 110px;
+    background-color: pink;
+    border-radius: 100px;
+}
+.tochscreen-ment2-ment{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 800px;
+    height: 200px;
+    font-size: 80px;
+    font-weight: 900;
+    background-color: yellow;
+    border-radius: 100px;
+}
