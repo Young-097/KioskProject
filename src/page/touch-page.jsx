@@ -1,11 +1,12 @@
+import { Link } from 'react-router-dom'
 import '../css/touch-page.css'
 import icon from "../img/icon.png"
 
 export default function TouchPage(){
     return(
         <>
+        <Link to="/manuChoice">
             <div className="tochscreen-ment-container">
-
 
                 <div className='tochscreen-ment1'>여기에서 <hr/>주문하세요!</div>
 
@@ -24,6 +25,7 @@ export default function TouchPage(){
                 <img src={icon} className='tochscreen-picture'/>
 
             </div>
+        </Link>
         </>
     )
 }
