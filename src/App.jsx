@@ -5,6 +5,7 @@ import PlaceChoice from './page/placeChoice-page'
 import Layout from './layout/Layout'
 import MenuChoice from './page/menuChoice-page'
 import TranslationLayout from './layout/TranslationLayout'
+import OrderCheck from './page/orderCheck-page'
 
 function App() {
   return(
@@ -16,6 +17,7 @@ function App() {
             <Route path='/placeChoice' element={<PlaceChoice/>}/>
             <Route path='/' element={<TranslationLayout/>}>
               <Route path='/menuChoice' element={<MenuChoice/>}/>
+              <Route path='/orderCheck' element={<OrderCheck/>}/>
             </Route>
           </Route>
         </Routes>

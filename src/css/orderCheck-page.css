@@ -1,0 +1,98 @@
+.OrderCheck-container{}
+
+.OrderCheck-title{
+    width: 1080px;
+    height: 200px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 65px;
+    font-weight: 900;
+}
+
+
+/* ------------------- 주문 내용 확인 ---------------------------- */
+.OrderCheck-main-container{
+    width: 1080px;
+    height: 1140px;
+    background-color: #D9D9D9;
+    display: flex;
+    justify-content: center;
+}
+
+.OrderCheck-main{
+    width: 920px;
+    height: 1140px;
+    background-color: yellow;
+}
+
+
+/* -------------------- 결제 방법 선택 ----------------------- */
+.OrderCheck-payment-container{
+    width: 1080px;
+    height: 250px;
+    background-color: #353030;
+}
+
+.OrderCheck-amount{
+    width: 1080px;
+    height: 70px;
+    font-size: 40px;
+    font-weight: 900;
+    color: white;
+    display: flex;
+    justify-content: end;
+}
+
+.OrderCheck-amount-number{
+    font-size: 40px;
+    font-weight: 900;
+    margin-left: 20px;
+    margin-right: 20px;
+    color: yellow;
+}
+
+/* ------------------------------------------------- */
+.OrderCheck-payment{
+    width: 1040px;
+    height: 140px;
+    margin: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+
+.btnOll{
+    border-radius: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 40px;
+    font-weight: bold;
+}
+
+.OrderCheckBtn1{
+    height: 140px;
+    background-color: white;
+}
+.OrderCheckBtn2{
+    height: 140px;
+    background-color: #D9D9D9;
+    color: #B9AEAE;
+}
+.OrderCheckBtn3{
+    height: 140px;
+    background-color: red;
+    color: white;
+}
+
+.OrderCheck-payment-Btn1{
+    width: 180px;
+}
+.OrderCheck-payment-Btn2{
+    width: 170px;
+}
+.OrderCheck-payment-Btn3{
+    width: 240px;
+}

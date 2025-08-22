@@ -1,3 +1,4 @@
+import { Link } from "react-router-dom"
 import "../css/menuChoice-page.css"
 
 export default function MenuChoice(){
@@ -48,7 +49,9 @@ export default function MenuChoice(){
                 <div className="MenuChoice-cart-payment-container">
                     <div className="MenuChoice-cart-btn MenuChoice1">원바코드</div>
                     <div className="MenuChoice-cart-btn MenuChoice2">쿠폰•교환권</div>
-                    <div className="MenuChoice-cart-btn MenuChoice3">결제</div>
+                    <Link to="/orderCheck">
+                        <div className="MenuChoice-cart-btn MenuChoice3">결제</div>
+                    </Link>
                 </div>
             </div>
         </>
