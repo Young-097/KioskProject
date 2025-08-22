@@ -1,0 +1,163 @@
+.MenuChoice-container{
+    width: 1080px;
+    height: 1121px;
+    display: flex;
+}
+
+.MenuChoice-cartBtn-container{
+    width: 1080px;
+    height: 70px;
+    display: flex;
+    justify-content: center;
+}
+
+.MenuChoice-cart-container{
+    width: 1080px;
+    height: 399px;
+    background-color: #353030;
+}
+
+.MenuChoice-title-container{
+    width: 250px;
+    height: 1121px;
+    display: flex;
+    align-items: flex-end;
+    flex-direction: column;
+    gap: 10px;
+    
+}
+
+.MenuChoice-menu-container{
+    width: 830px;
+    height: 1121px;
+    background-color: yellow;
+}
+
+
+
+/* 타이틀 버튼 */
+.MenuChoice-recommend{
+    width: 210px;
+    height: 225px;
+    margin-top: 41px;
+    font-size: 40px;
+    font-weight: 900;
+    border-radius: 20px 0 0 20px;
+    background-color: rgb(248, 248, 248);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+}
+
+.MenuChoice-title{
+    width: 210px;
+    height: 130px;
+    font-size: 38px;
+    font-weight: 900;
+    border-radius: 20px 0 0 20px;
+    background-color: rgb(248, 248, 248);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+
+/* 장바구니 버튼 */
+
+.MenuChoice-cartBtn{
+    width: 250px;
+    height: 70px;
+    border-radius: 20px 20px 0 0;
+    background-color: #353030;
+    color: white;
+    font-weight: 900;
+    font-size: 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* 장바구니 화면 / 쿠폰 / 결제 */
+
+.MenuChoice-cart-amount-container{
+    width: 1080px;
+    height: 70px;
+    display: flex;
+
+}
+
+.MenuChoice-cart-number{
+    width: 510px;
+    height: 70px;
+    margin-left: 30px;
+    display: flex;
+    align-items: center;
+    color: white;
+    font-size: 40px;
+    font-weight: 900;
+}
+
+.MenuChoice-cart-num1{
+    color: yellow;
+    margin-left: 30px;
+}
+.MenuChoice-cart-pay{
+    width: 510px;
+    height: 70px;
+    margin-right: 30px;
+    display: flex;
+    justify-content: end;
+    align-items: center;
+    color: white;
+    font-size: 40px;
+    font-weight: 900;
+}
+
+.MenuChoice-cart-num2{
+    color: yellow;
+    margin-right: 30px;
+}
+/* ------------------------------------ */
+.MenuChoice-cart-screen-container{
+    width: 1080px;
+    height: 189px;
+    margin-bottom: 40px;
+}
+
+/* ------------------------------------- */
+.MenuChoice-cart-payment-container{
+    width: 1080px;
+    height: 80px;
+    margin-bottom: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+}
+
+.MenuChoice-cart-btn{
+    width: 320px;
+    height: 80px;
+    background-color: red;
+    border-radius: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 45px;
+    font-weight: 900;
+}
+
+.MenuChoice1{
+    background-color: #159F88;
+    color: black;
+}
+.MenuChoice2{
+    background-color: #E5E5E5;
+    color: black;
+}
+.MenuChoice3{
+    background-color: red;
+    color: white;
+}

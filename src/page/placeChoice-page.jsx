@@ -1,3 +1,4 @@
+import { Link } from 'react-router-dom'
 import '../css/placeChoice-page.css'
 import picture from "../img/홍보영상.png"
 
@@ -16,14 +17,18 @@ export default function PlaceChoice(){
 
 
             <div className="placeChoice-container">
-                <div className='placeChoice'>
-                    <div className='placeChoice-touchpicture'></div>
-                    <div className='placeChoice-ment'>매장식사</div>
-                </div>
-                <div className='placeChoice'>
-                    <div className='placeChoice-touchpicture'></div>
-                    <div className='placeChoice-ment'>포장주문</div>
-                </div>
+                <Link to="/menuChoice">
+                    <div className='placeChoice'>
+                        <div className='placeChoice-touchpicture'></div>
+                        <div className='placeChoice-ment'>매장식사</div>
+                    </div>
+                </Link>
+                <Link to="/menuChoice">
+                    <div className='placeChoice'>
+                        <div className='placeChoice-touchpicture'></div>
+                        <div className='placeChoice-ment'>포장주문</div>
+                    </div>
+                </Link>
             </div>
 
 

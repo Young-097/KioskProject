@@ -5,7 +5,7 @@ import icon from "../img/icon.png"
 export default function TouchPage(){
     return(
         <>
-        <Link to="/manuChoice">
+        <Link to="/placeChoice">
             <div className="tochscreen-ment-container">
 
                 <div className='tochscreen-ment1'>여기에서 <hr/>주문하세요!</div>

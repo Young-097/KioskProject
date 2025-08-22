@@ -1,0 +1,71 @@
+.NavBarTranslation-container{
+    height: 100px;
+    background-color: rgb(133, 36, 36);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 185px;
+}
+
+.NavBarTranslation-button-container{
+    width: 665px;
+    height: 100px;
+    background-color: rgb(133, 36, 36);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+
+.NavBarTranslation-firstButton{
+    width: 200px;
+    height: 60px;
+    background-color: rgb(133, 36, 36);
+    font-size: 30px;
+    font-family: 900;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    border-radius: 30px;
+}
+
+.NavBarTranslation-firstButton:hover{
+    background-color: rgb(253, 253, 122);
+}
+
+.NavBarTranslation-time{
+    width: 125px;
+    height: 60px;
+    background-color: rgb(133, 36, 36);
+    font-size: 30px;
+    font-family: 900;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    border-radius: 30px;
+    
+}
+
+.NavBarTranslation-time:hover{
+    background-color: rgb(253, 253, 122);
+}
+
+.NavBarTranslation-button{
+    width: 125px;
+    height: 60px;
+    background-color: rgb(133, 36, 36);
+    font-size: 21px;
+    font-family: 900;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    border-radius: 30px;
+}
+
+.NavBarTranslation-button:hover{
+    background-color: rgb(253, 253, 122);
+}
+

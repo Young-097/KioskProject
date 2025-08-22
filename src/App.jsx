@@ -2,19 +2,24 @@ import { Route, Routes } from 'react-router-dom'
 import './App.css'
 import TouchPage from './page/touch-page'
 import PlaceChoice from './page/placeChoice-page'
-import Layout from './page/Layout'
+import Layout from './layout/Layout'
+import MenuChoice from './page/menuChoice-page'
+import TranslationLayout from './layout/TranslationLayout'
 
 function App() {
   return(
     <>
-    <div className='desktop-container'>
-      <Routes>
-        <Route index element={<TouchPage/>}/>
-        <Route path='/' element={<Layout/>}>
-          <Route path='/manuChoice' element={<PlaceChoice/>}/>
-        </Route>
-      </Routes>
-    </div>
+      <div className='desktop-container'>
+        <Routes>
+          <Route index element={<TouchPage/>}/>
+          <Route path='/' element={<Layout/>}>
+            <Route path='/placeChoice' element={<PlaceChoice/>}/>
+            <Route path='/' element={<TranslationLayout/>}>
+              <Route path='/menuChoice' element={<MenuChoice/>}/>
+            </Route>
+          </Route>
+        </Routes>
+      </div>
     </>
   )
 }
